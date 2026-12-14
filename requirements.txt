@@ -1,0 +1,14 @@
+# Validated with Python 3.11, CUDA 11.8.
+# Install torch first with the index URL matching your CUDA, e.g.:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+torch==2.5.1
+transformers==4.57.1
+tokenizers==0.22.2
+accelerate==1.13.0
+safetensors==0.7.0
+fschat==0.2.31
+sentencepiece==0.2.1
+numpy
+shortuuid
+tqdm
+bayesian-optimization==1.5.1   # SWIFT baseline
